@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/resenhas.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="shortcut icon" href="../img/logo-contraste.ico" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+    </style>
+    <title>ISOKAN</title>
+</head>
+
+<body>
+
+    <!-- Plano de Fundo -->
+    <img src="" alt="">
+
+    <header class="header">
+        <a class="logo" href="./index.html">
+            <img src="../img/logo.png">
+            <img src="../img/isokan-branco.png">
+        </a>
+        <div class="menu-mobile">
+            <i class="material-icons">menu</i>
+        </div>
+        <div class="nav-mobile">
+            <div>
+                <a href="./index.html">Home</a>
+                <br><br>
+                <hr>
+                <br>
+                <a href="./about-us.html">About us</a>
+                <br><br>
+                <hr>
+                <br>
+                <a href="./galery.html">Galery</a>
+                <br><br>
+                <hr>
+                <br>
+                <a href="./reviews.html">Review</a>
+                <br><br>
+            </div>
+        </div>
+        <nav class="nav">
+            <div>
+                <a href="./index.html">Home</a>
+                <a href="./about-us.html">About us</a>
+                <a href="./galery.html">Galery</a>
+                <a href="./reviews.html">Review</a>
+            </div>
+        </nav>
+        <div class="config">
+            <a href="../resenhas.html">
+                <div class="idioma en">
+                    <img src="">
+                </div>
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="container-externo-fullpage">
+            <h1 class="titulo-pagina">Reviews</h1>
+            <p class="introducao-resenhas">On this page you can check reviews, opinions, ideas and proposals
+                left by other users after knowing our digital collection! In addition, you can also leave yours.</p>
+            <br>
+            <h4 class="deixe-resenha">Leave your review:</h4>
+            <br>
+            <div class="container-inputs">
+                <!-- <div class="input">
+                    <input type="text" id="titulo-resenha" class="titulo-resenha-classe"
+                        placeholder="Título da resenha">
+                </div> -->
+
+                <div class="input">
+                    <label class="label-estrelas titulo-resenha-classe">Rate our site with stars:</label>
+                    <div class="container-estrelas">
+                        <span class="estrela" data-valor="1">★</span>
+                        <span class="estrela" data-valor="2">★</span>
+                        <span class="estrela" data-valor="3">★</span>
+                        <span class="estrela" data-valor="4">★</span>
+                        <span class="estrela" data-valor="5">★</span>
+                    </div>
+                    <input type="hidden" id="avaliacao-estrelas" value="0">
+                </div>
+
+                <div class="input">
+                    <input type="text" id="nome-autor" class="autor-resenha-classe" placeholder="Your name">
+                </div>
+
+                <!-- <div class="input">
+                    <input type="date" id="data-resenha" class="titulo-resenha-classe">
+                </div> -->
+
+                <div class="input">
+                    <textarea id="texto-resenha" class="texto-resenha-classe" placeholder="Your opinions"></textarea>
+                    <!-- <input type="text" id="texto-resenha" class="texto-resenha-classe" placeholder="Suas opiniões"> -->
+                </div>
+
+                <div class="botao-enviar-resenha">
+                    <button onclick="enviarResenha()" class="botao">
+                        Send review
+                    </button>
+                </div>
+            </div>
+            <br>
+            <h4 class="deixe-resenha">Check out the previous reviews:</h4>
+            <br>
+            <div class="container-externo-card">
+                
+                <div class="containerResenhaFicticia">
+                    <div class="estilo-card-ficticio">
+                        <div class="estrelas-card">★★★☆☆</div>
+                        <p class="texto-card-ficticio">Gostei do site, porém achei que falta conteúdo!</p>
+                        <p class="autor-card-ficticio">Maria Luíza, 12/21/2024</p>
+                    </div>
+                </div>
+
+                <div class="containerResenhaFicticia">
+                    <div class="estilo-card-ficticio">
+                        <div class="estrelas-card">★★★★★</div>
+                        <p class="texto-card-ficticio">I really liked the purpose of the site. It’s all very well done and organized. The layout of the site is also amazing. For sure I will come back to see new updates!</p>
+                        <p class="autor-card-ficticio">Alice, 02/10/2025</p>
+                    </div>
+                </div>
+            
+                <div class="containerResenhaFicticia">
+                    <div class="estilo-card-ficticio">
+                        <div class="estrelas-card">☆☆☆☆☆</div>
+                        <p class="texto-card-ficticio">Não achei o conteúdo relevante e não me senti representado.</p>
+                        <p class="autor-card-ficticio">Anônimo, 04/13/2025</p>
+                    </div>
+                </div>
+            
+                <div class="containerResenhaFicticia">
+                    <div class="estilo-card-ficticio">
+                        <div class="estrelas-card">★★★★☆</div>
+                        <p class="texto-card-ficticio">Já li a maioria dos livros indicados nesse site e são todos muito
+                            bons. Ótimas escolhas! </p>
+                        <p class="autor-card-ficticio">Márcio, 08/29/2025</p>
+                    </div>
+            
+                </div>
+            
+                <div id="containerResenha">
+                    <div class="estilo-card">
+                        <h3 class="titulo-card">Título da Resenha</h3>
+                        <p class="texto-card">Texto da Resenha</p>
+                        <p class="autor-card">Nome do Autor</p>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div id="parte-1-pai">
+            <div id="parte-1">
+                <div id="isokan-2">
+                    <img src="../img/tecendo laços branco.png" alt="Logo ISOKAN">
+                    <!-- <p>ISOKAN é uma instituição comprometida com a valorização e difusão da cultura africana e afro-brasileira. Nosso trabalho promove educação, conscientização e inclusão social, fortalecendo identidades e conectando pessoas a informações, recursos e iniciativas que celebram a riqueza cultural africana no Brasil.</p> -->
+                    <button onclick="window.open('./policy.html')">Privacy policy</button>
+                    <button onclick="window.open('./terms.html')">Terms of use</button>
+                </div>
+                <div id="redes-sociais-2">
+                    <h3>Our contacts and social medias</h3>
+                    <div>
+                        <a href="https://www.facebook.com/ifspcaraguatatuba/?locale=pt_BR"><img src="../img/facebook.png" alt="Facebook"></a>
+                        <a href="https://www.instagram.com/ifspcaraguatatuba/"><img src="../img/instagram-branco.png" alt="Instagram"></a>
+                        <a href="https://wa.me/5512996562096?text=Olá,%20quero%20conhecer%20melhor%20o%20ISOKAN!"><img src="../img/whatsapp-branco (3).png" alt="Whatsapp"></a>
+                        <a href="https://www.youtube.com/user/IFSPCampusCaragua"><img src="../img/youtube-branco.png" alt="Youtube"></a>
+                        <a href="mailto:gabriel.limongi@aluno.ifsp.edu.br"><img src="../img/email-branco (2).png" alt="Email"></a>
+                        <a href="https://www.tiktok.com"><img src="../img/tiktok-branco.png" alt="TikTok"></a>
+                    </div>
+                </div>
+                <div id="cadastro">
+                    <h3>Be part of our history</h3>
+                    <form action="">
+                        <label for="name">Name:</label>
+                        <input type="text"><br>
+                        <label for="name">E-mail:</label>
+                        <input type="email" required pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"><br>
+                        <button type="submit" id="cadastroIndex">Join</button>
+                    </form>
+                </div>
+                <div id="isokan">
+                    <img src="../img/tecendo laços branco.png" alt="Logo ISOKAN">
+                    <!-- <p>ISOKAN é uma instituição comprometida com a valorização e difusão da cultura africana e afro-brasileira. Nosso trabalho promove educação, conscientização e inclusão social, fortalecendo identidades e conectando pessoas a informações, recursos e iniciativas que celebram a riqueza cultural africana no Brasil.</p> -->
+                    <button onclick="window.open('./policy.html')">Privacy policy</button>
+                    <button onclick="window.open('./terms.html')">Terms of use</button>
+                </div>
+                <div id="redes-sociais">
+                    <h3>Our contacts and social medias</h3>
+                    <div>
+                        <a href="https://www.facebook.com/ifspcaraguatatuba/?locale=pt_BR"><img src="../img/facebook.png" alt="Facebook"></a>
+                        <a href="https://www.instagram.com/ifspcaraguatatuba/"><img src="../img/instagram-branco.png" alt="Instagram"></a>
+                        <a href="https://wa.me/5512996562096?text=Olá,%20quero%20conhecer%20melhor%20o%20ISOKAN!"><img src="../img/whatsapp-branco (3).png" alt="Whatsapp"></a>
+                        <a href="https://www.youtube.com/user/IFSPCampusCaragua"><img src="../img/youtube-branco.png" alt="Youtube"></a>
+                        <a href="mailto:gabriel.limongi@aluno.ifsp.edu.br"><img src="../img/email-branco (2).png" alt="Email"></a>
+                        <a href="https://www.tiktok.com"><img src="../img/tiktok-branco.png" alt="TikTok"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="parte-2">
+            <p>&copy; 2025 ISOKAN. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script src="../js/menu-mobile.js"></script>
+    <script src="../js/resenhasEn.js"></script>
+</body>
+</html>

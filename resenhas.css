@@ -1,0 +1,252 @@
+main {
+    background-color: #ef9c13;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 90px;
+}
+
+.container-externo-fullpage{
+    background-color: #e9c46a;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 40px;
+    padding: 20px;
+}
+
+.titulo-pagina {
+    font-size: 3rem;
+    line-height: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    font-family: "Funnel Display", roboto;
+}
+
+.introducao-resenhas{
+    text-align: center;
+    justify-content: center;
+    margin: 35px;
+}
+
+.deixe-resenha{
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    font-weight: 350;
+    text-align: center;
+}
+
+.input {
+    margin-bottom: 1.5rem;
+    background-color: #f9fceb;
+}
+
+.input:hover{
+    box-shadow: 0 4px 8px #264653, 0 0 10px #264653;
+    /* transform: scale(1.05); */
+    transition: all 0.3s ease;
+}
+
+.resenha {
+    background-color: #f9fceb; 
+    border-width: 1px; 
+    border-color: #d1d5db; 
+    border-style: solid;
+    border-radius: 20px; 
+    padding: 0.7rem; 
+    margin-bottom: 1rem; 
+    position: relative; 
+    /* display: none;  */
+    width: 100%;
+    
+}
+
+.resenha:hover{
+    box-shadow: 0 4px 8px #264653, 0 0 10px #264653;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.container-inputs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo-resenha-classe{
+    width: 400px;
+    padding: 0.5rem; 
+    border-width: 1px; 
+    border-color: #d1d5db;
+    box-sizing: border-box; 
+}
+
+.autor-resenha-classe{
+    width: 400px;
+    padding: 0.5rem; 
+    border-width: 1px; 
+    border-color: #d1d5db; 
+    border-radius: 0.25rem; 
+    box-sizing: border-box; 
+}
+
+.texto-resenha-classe{
+    width: 400px;
+    padding: 0.5rem; 
+    border-width: 1px; 
+    border-color: #d1d5db; 
+    border-radius: 0.25rem; 
+    box-sizing: border-box; 
+}
+
+.botao-enviar-resenha {
+    display: flex;
+    justify-content: center;
+}
+
+.botao {
+    background-color: #eba743; 
+    padding-top: 0.5rem; 
+    padding-bottom: 0.5rem;
+    padding-left: 1rem; 
+    padding-right: 1rem;
+    color: #ffffff; 
+    border-radius: 0.5rem;
+    cursor: pointer; 
+    margin-bottom: 1.25rem; 
+    transition: background-color 0.2s ease; 
+}
+
+.botao:hover {
+    background-color: #264653 ;
+}
+
+.estilo-card {
+    background-color: #f9fceb; 
+    border-width: 1px; 
+    border-color: #d1d5db; 
+    border-style: solid;
+    border-radius: 20px; 
+    padding: 0.7rem; 
+    margin-bottom: 1rem; 
+    position: relative; 
+    display: none; 
+    width: 100%;
+}
+
+.estilo-card:hover {
+    box-shadow: 0 4px 8px #264653, 0 0 10px #264653;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+} 
+
+.titulo-card {
+    font-size: 1.25rem; 
+    line-height: 1.75rem; 
+    font-weight: 600; 
+    margin-top: 0; 
+    margin-bottom: 0.5rem; 
+}
+
+.estilo-card .autor-card{
+    margin-bottom: 1rem;
+    font-size: 0.8rem;
+}
+
+.texto-card {
+    margin-bottom: 1rem;
+}
+
+.container-externo-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.estilo-card-ficticio {
+    background-color: #f9fceb; 
+    border-width: 1px; 
+    border-color: #d1d5db; 
+    border-style: solid;
+    border-radius: 20px; 
+    padding: 0.7rem;
+    margin-bottom: 1rem; 
+    position: relative; 
+    width: 100%;
+
+}
+
+.estilo-card-ficticio:hover{
+    box-shadow: 0 4px 8px #264653, 0 0 10px #264653;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+
+.titulo-card-ficticio {
+    font-size: 1.25rem; 
+    line-height: 1.75rem; 
+    font-weight: 600; 
+    margin-top: 0; 
+    margin-bottom: 0.5rem;
+}
+
+.autor-card-ficticio {
+    margin-bottom: 1rem;
+    font-size: 0.8rem;
+}
+
+.texto-card-ficticio {
+    margin-bottom: 1rem;
+}
+
+.containerResenhaFicticia, #containerResenha {
+    width: 60%;
+}
+
+
+.label-estrelas {
+    display: block;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.container-estrelas {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+
+.estrela {
+    font-size: 2.5rem;
+    cursor: pointer;
+    color: #d1d5db;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.estrela:hover {
+    transform: scale(1.2);
+}
+
+.estrela.ativa {
+    color: #fbbf24;
+}
+
+.estrela.selecionada {
+    color: #f59e0b;
+}
+
+.estrelas-card {
+    color: #f59e0b;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
